@@ -28,7 +28,7 @@ export default function ImpressumPage() {
           href="/"
           className="inline-flex rounded-full border border-[#e6dbc8] bg-white px-4 py-2 text-sm font-bold text-[#121212] transition hover:bg-[#f6efe1]"
         >
-          Zurück zur StartSeite
+          Zurück zur Startseite
         </Link>
 
         <div className="mt-8">
@@ -59,9 +59,9 @@ export default function ImpressumPage() {
             <p>E-Mail: {siteConfig.email}</p>
           </LegalCard>
 
-          <LegalCard title="Umsatzsteuer">
+          {/* <LegalCard title="Umsatzsteuer">
             <p>{siteConfig.vatId}</p>
-          </LegalCard>
+          </LegalCard> */}
 
           <LegalCard title="Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV">
             <p>{siteConfig.responsibleForContent}</p>
@@ -71,7 +71,7 @@ export default function ImpressumPage() {
             <p>
               Die Inhalte dieser Website wurden mit größter Sorgfalt erstellt.
               Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte
-              önnen wir jedoch keine Gewähr übernehmen.
+              können wir jedoch keine Gewähr übernehmen.
             </p>
           </LegalCard>
 
