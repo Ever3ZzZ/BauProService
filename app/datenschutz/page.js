@@ -28,7 +28,7 @@ export default function DatenschutzPage() {
           href="/"
           className="inline-flex rounded-full border border-[#e6dbc8] bg-white px-4 py-2 text-sm font-bold text-[#121212] transition hover:bg-[#f6efe1]"
         >
-          Zurück zur StartSeite
+          Zurück zur Startseite
         </Link>
 
         <div className="mt-8">
@@ -36,12 +36,8 @@ export default function DatenschutzPage() {
             Rechtliches
           </p>
           <h1 className="mt-4 text-4xl font-black tracking-[-0.04em] text-[#121212] sm:text-5xl">
-            Datenschutz
+            Datenschutzerklärung
           </h1>
-          <p className="mt-5 rounded-2xl border border-[#f0d89f] bg-[#fff7df] px-5 py-4 text-sm leading-7 text-[#6f5a25]">
-            Diese Datenschutzerklärung ist als solide Ausgangsbasis für die aktuelle Website gedacht.
-Vor Livegang sollten Hosting, Tracking, eingebundene Dienste und Unternehmensdaten final geprüft werden.
-          </p>
         </div>
 
         <div className="mt-10 space-y-6">
@@ -61,61 +57,57 @@ Vor Livegang sollten Hosting, Tracking, eingebundene Dienste und Unternehmensdat
               Wir verarbeiten personenbezogene Daten nur, soweit dies zur Bereitstellung einer funktionsfähigen Website sowie unserer Inhalte und Leistungen erforderlich ist.
             </p>
             <p>
-              Die Verarbeitung erfolgt nach den gesetzlichen Vorgaben, insbesondere der Datenschutz-Grundverordnung (DSGVO).
+              Die Verarbeitung erfolgt nach den gesetzlichen Vorgaben, insbesondere der Datenschutz-Grundverordnung (DSGVO) sowie des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes (TDDDG).
             </p>
           </PrivacyCard>
 
           <PrivacyCard title="3. Hosting und Server-Logfiles">
             <p>
-              Beim Aufruf dieser Website können durch den Hosting-Provider technisch notwendige Daten in Server-Logfiles verarbeitet werden, zum Beispiel IP-Adresse, Datum und Uhrzeit des Zugriffs, aufgerufene Seite, Referrer, Browsertyp und Betriebssystem.
-
-              Diese Verarbeitung erfolgt zur technischen Bereitstellung, Stabilität und Sicherheit der Website.
+              Diese Website wird über den Hosting-Dienstleister Vercel Inc. (440 N Barranca Ave #4133, Covina, CA 91723, USA) bereitgestellt. Beim Aufruf dieser Website können durch den Hosting-Provider technisch notwendige Daten in Server-Logfiles verarbeitet werden, zum Beispiel IP-Adresse, Datum und Uhrzeit des Zugriffs, aufgerufene Seite, Referrer, Browsertyp und Betriebssystem.
             </p>
             <p>
-              Diese Verarbeitung erfolgt zur technischen Bereitstellung,
-              Stabilitaet und Sicherheit der Website.
+              Diese Verarbeitung erfolgt zur technischen Bereitstellung, Stabilität und Sicherheit der Website auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO.
             </p>
           </PrivacyCard>
 
-          <PrivacyCard title="4. Kontaktaufnahme per Telefon, E-Mail oder WhatsApp">
+          <PrivacyCard title="4. Kontaktaufnahme per Kontaktformular, Telefon, E-Mail oder WhatsApp">
             <p>
-              Wenn Sie uns per Telefon, E-Mail oder WhatsApp kontaktieren, verarbeiten wir die von Ihnen übermittelten Daten zur Bearbeitung Ihrer Anfrage und für den Fall von Anschlussfragen.
+              Wenn Sie uns über das Kontaktformular auf der Website, per Telefon, E-Mail oder WhatsApp kontaktieren, verarbeiten wir die von Ihnen übermittelten Daten (z. B. Name, Telefonnummer, E-Mail-Adresse sowie Ihre Nachricht) zur Bearbeitung Ihrer Anfrage und für den Fall von Anschlussfragen.
             </p>
             <p>
-              Bei einer Kontaktaufnahme über WhatsApp erfolgt die Kommunikation über WhatsApp Ireland Limited beziehungsweise verbundene Unternehmen von Meta.
-              Dabei können personenbezogene Daten auch außerhalb der EU verarbeitet werden.
+              Die Verarbeitung dieser Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO, sofern Ihre Anfrage mit der Erfüllung eines Vertrags zusammenhängt oder zur Durchführung vorvertraglicher Maßnahmen erforderlich ist. In allen übrigen Fällen beruht die Verarbeitung auf unserem berechtigten Interesse an der effektiven Bearbeitung der an uns gerichteten Anfragen (Art. 6 Abs. 1 lit. f DSGVO).
+            </p>
+            <p>
+              Zudem nutzen wir zur internen Weiterleitung von Kontaktformular-Anfragen den Messaging-Dienst Telegram (Telegram FZ-LLC / Telegram Messenger Inc.). Dabei werden Ihre im Formular eingegebenen Kontaktdaten an unsere interne Empfängergruppe übermittelt.
+            </p>
+            <p>
+              Bei einer Kontaktaufnahme über WhatsApp erfolgt die Kommunikation über WhatsApp Ireland Limited beziehungsweise verbundene Unternehmen von Meta. Dabei können personenbezogene Daten auch außerhalb der EU verarbeitet werden.
             </p>
           </PrivacyCard>
 
           <PrivacyCard title="5. Cookies und Tracking">
             <p>
-              Nach aktuellem Stand verwendet diese Website keine einwilligungspflichtigen Analyse- oder Marketing-Cookies.
-            </p>
-            <p>
-              Falls später Tracking-, Analyse- oder Drittanbieter-Tools eingebunden werden, muss diese Datenschutzerklärung entsprechend erweitert und gegebenenfalls ein Consent-Banner ergänzt werden.
+              Diese Website verwendet keine einwilligungspflichtigen Analyse- oder Marketing-Cookies und bindet keine externen Tracking-Tools ein.
             </p>
           </PrivacyCard>
 
           <PrivacyCard title="6. Ihre Rechte">
             <p>
-              Sie haben im Rahmen der gesetzlichen Vorschriften insbesondere das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit sowie Widerspruch gegen die Verarbeitung Ihrer personenbezogenen Daten.
-
-              Zudem besteht ein Beschwerderecht bei einer zuständigen Datenschutzaufsichtsbehörde.
+              Sie haben im Rahmen der gesetzlichen Vorschriften insbesondere das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16 DSGVO), Löschung (Art. 17 DSGVO), Einschränkung der Verarbeitung (Art. 18 DSGVO), Datenübertragbarkeit (Art. 20 DSGVO) sowie Widerspruch gegen die Verarbeitung Ihrer personenbezogenen Daten (Art. 21 DSGVO).
             </p>
             <p>
-              Zudem besteht ein Beschwerderecht bei einer zustaendigen
-              Datenschutzaufsichtsbehoerde.
+              Zudem besteht ein Beschwerderecht bei einer zuständigen Datenschutzaufsichtsbehörde (Art. 77 DSGVO).
             </p>
           </PrivacyCard>
 
           <PrivacyCard title="7. SSL- beziehungsweise TLS-Verschlüsselung">
             <p>
-              Diese Website nutzt aus Sicherheitsgründen und zum Schutz der Übertragung vertraulicher Inhalte eine SSL- beziehungsweise TLS-Verschlüsselung.
+              Diese Website nutzt aus Sicherheitsgründen und zum Schutz der Übertragung vertraulicher Inhalte, wie zum Beispiel Anfragen über das Kontaktformular, eine SSL- beziehungsweise TLS-Verschlüsselung.
             </p>
           </PrivacyCard>
 
           <PrivacyCard title="8. Stand dieser Datenschutzerklärung">
-            <p>Stand: Mai 2026</p>
+            <p>Stand: November 2026</p>
           </PrivacyCard>
         </div>
       </div>

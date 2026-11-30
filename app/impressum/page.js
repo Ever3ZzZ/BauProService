@@ -38,9 +38,6 @@ export default function ImpressumPage() {
           <h1 className="mt-4 text-4xl font-black tracking-[-0.04em] text-[#121212] sm:text-5xl">
             Impressum
           </h1>
-          <p className="mt-5 rounded-2xl border border-[#f0d89f] bg-[#fff7df] px-5 py-4 text-sm leading-7 text-[#6f5a25]">
-            Alle Angaben wurden sorgfältig geprüft und entsprechen dem aktuellen Stand des Unternehmens.
-          </p>
         </div>
 
         <div className="mt-10 space-y-6">
@@ -59,9 +56,31 @@ export default function ImpressumPage() {
             <p>E-Mail: {siteConfig.email}</p>
           </LegalCard>
 
-          {/* <LegalCard title="Umsatzsteuer">
-            <p>{siteConfig.vatId}</p>
-          </LegalCard> */}
+          {/* Раскомментировать, если владелец подтвердит наличие номера USt-IdNr. (DE...)
+          <LegalCard title="Umsatzsteuer-ID">
+            <p>
+              Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:{" "}
+              {siteConfig.vatId}
+            </p>
+          </LegalCard>
+          */}
+
+          <LegalCard title="Aufsichtsbehörde / Zuständige Kammer">
+            <p>Handwerkskammer für Unterfranken</p>
+            <p>Rennweger Ring 3, 97070 Würzburg</p>
+            <p>
+              Berufsrechtliche Regelungen: Handwerksordnung (HwO), einsehbar
+              unter{" "}
+              <a
+                href="https://www.gesetze-im-internet.de/hwo/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline hover:text-[#121212]"
+              >
+                www.gesetze-im-internet.de/hwo
+              </a>
+            </p>
+          </LegalCard>
 
           <LegalCard title="Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV">
             <p>{siteConfig.responsibleForContent}</p>

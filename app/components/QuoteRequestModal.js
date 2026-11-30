@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useState } from "react";
 
 const serviceOptions = [
@@ -86,29 +87,29 @@ export default function QuoteRequestModal({ open, onClose }) {
   };
 
   const handleSubmit = async (event) => {
-  event.preventDefault();
+    event.preventDefault();
 
-  try {
-    const response = await fetch("/api/contact", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify(formData),
-    });
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(formData),
+      });
 
-    const result = await response.json();
+      const result = await response.json();
 
-    if (result.success) {
-      setIsSubmitted(true);
-    } else {
-      alert("Fehler beim Senden.");
+      if (result.success) {
+        setIsSubmitted(true);
+      } else {
+        alert("Fehler beim Senden. Bitte versuchen Sie es erneut.");
+      }
+    } catch (error) {
+      console.error(error);
+      alert("Fehler beim Senden. Bitte versuchen Sie es erneut.");
     }
-  } catch (error) {
-    console.error(error);
-    alert("Fehler beim Senden.");
-  }
-};
+  };
 
   return (
     <div className="quote-modal-backdrop fixed inset-0 z-[90] flex items-end justify-center bg-[#120f0a]/58 p-3 backdrop-blur-sm sm:items-center sm:p-6">
@@ -130,8 +131,8 @@ export default function QuoteRequestModal({ open, onClose }) {
             </h2>
             <p className="mt-3 hidden max-w-2xl text-sm leading-7 text-[#655e55] sm:block sm:text-base">
               Senden Sie uns kurz die wichtigsten Informationen zu Ihrem
-              Projekt. Die Formularbasis ist bereits vorbereitet; als nächster
-              Schritt wird der Versand mit Telegram verbunden.
+              Projekt. Wir melden uns zeitnah für eine unverbindliche
+              Ersteinschätzung bei Ihnen zurück.
             </p>
           </div>
 
@@ -148,15 +149,14 @@ export default function QuoteRequestModal({ open, onClose }) {
           {isSubmitted ? (
             <div className="rounded-[26px] border border-[#d8ebcf] bg-[#f3fbef] p-6">
               <p className="text-sm font-black uppercase tracking-[0.18em] text-[#3f7c32]">
-                Formular vorbereitet
+                Anfrage gesendet
               </p>
               <h3 className="mt-2 text-2xl font-black text-[#152411]">
-                Vielen Dank für Ihre Anfrage.
+                Vielen Dank für Ihre Anfrage!
               </h3>
               <p className="mt-4 max-w-2xl text-base leading-8 text-[#496044]">
-                Die Eingabemaske funktioniert bereits. Im nächsten Schritt
-                verbinden wir den Versand mit Ihrer Telegram-Gruppe, damit neue
-                Anfragen direkt dort ankommen.
+                Wir haben Ihre Projektdaten erhalten und melden uns schnellstmöglich
+                telefonisch oder per E-Mail bei Ihnen zurück.
               </p>
 
               <div className="mt-6 flex flex-col gap-3 sm:flex-row">
@@ -165,7 +165,7 @@ export default function QuoteRequestModal({ open, onClose }) {
                   onClick={() => setIsSubmitted(false)}
                   className="inline-flex items-center justify-center rounded-2xl bg-[#ffbf12] px-6 py-3.5 text-base font-black text-[#121212] transition hover:bg-[#f2b400]"
                 >
-                  Neue Anfrage bearbeiten
+                  Weitere Anfrage senden
                 </button>
                 <button
                   type="button"
@@ -286,9 +286,18 @@ export default function QuoteRequestModal({ open, onClose }) {
                 />
               </div>
 
-              <div className="hidden rounded-[22px] border border-[#eadfcd] bg-[#f8f2e6] px-5 py-4 text-sm leading-7 text-[#655e55] sm:block">
+              <div className="rounded-[22px] border border-[#eadfcd] bg-[#f8f2e6] px-5 py-4 text-sm leading-6 text-[#655e55]">
                 Die Anfrage ist unverbindlich. Ihre Angaben werden nur zur
-                Bearbeitung Ihres Anliegens verwendet.
+                Bearbeitung Ihres Anliegens verwendet. Weitere Informationen
+                finden Sie in unserer{" "}
+                <Link
+                  href="/datenschutz"
+                  onClick={onClose}
+                  className="font-bold text-[#121212] underline hover:text-[#8a7755]"
+                >
+                  Datenschutzerklärung
+                </Link>
+                .
               </div>
 
               <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
