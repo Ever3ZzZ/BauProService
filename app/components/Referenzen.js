@@ -181,9 +181,9 @@ const stepSlides = [
   {
     image: "/firstStep.jpg",
     label: "Schritt 1",
-    title: "Rohbau & Tragwerksmontage",
+    title: "Unterkonstruktion & Trockenbau",
     subtitle:
-      "Montage der Holzkonstruktion und Vorbereitung der Gebäudehülle",
+      "Montage der stabilen Metall- und Unterkonstruktionen für den passgenauen Innenausbau",
   },
   {
     image: "/step3.png",
