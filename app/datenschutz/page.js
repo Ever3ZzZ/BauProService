@@ -66,22 +66,25 @@ export default function DatenschutzPage() {
               Diese Website wird über den Hosting-Dienstleister Vercel Inc. (440 N Barranca Ave #4133, Covina, CA 91723, USA) bereitgestellt. Beim Aufruf dieser Website können durch den Hosting-Provider technisch notwendige Daten in Server-Logfiles verarbeitet werden, zum Beispiel IP-Adresse, Datum und Uhrzeit des Zugriffs, aufgerufene Seite, Referrer, Browsertyp und Betriebssystem.
             </p>
             <p>
-              Diese Verarbeitung erfolgt zur technischen Bereitstellung, Stabilität und Sicherheit der Website auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO.
+              Diese Verarbeitung erfolgt zur technischen Bereitstellung, Stabilität und Sicherheit der Website auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO. Die Datenübermittlung in die USA stützt sich auf das EU-US Data Privacy Framework sowie auf Standardvertragsklauseln der EU-Kommission im Rahmen eines Auftragsverarbeitungsvertrags (Data Processing Addendum).
             </p>
           </PrivacyCard>
 
           <PrivacyCard title="4. Kontaktaufnahme per Kontaktformular, Telefon, E-Mail oder WhatsApp">
             <p>
-              Wenn Sie uns über das Kontaktformular auf der Website, per Telefon, E-Mail oder WhatsApp kontaktieren, verarbeiten wir die von Ihnen übermittelten Daten (z. B. Name, Telefonnummer, E-Mail-Adresse sowie Ihre Nachricht) zur Bearbeitung Ihrer Anfrage und für den Fall von Anschlussfragen.
+              Wenn Sie uns über das Kontaktformular auf der Website, per Telefon, E-Mail oder WhatsApp kontaktieren, verarbeiten wir die von Ihnen übermittelten Daten (z. B. Name, Telefonnummer, E-Mail-Adresse, Ort des Projekts sowie Ihre Projektbeschreibung) zur Bearbeitung Ihrer Anfrage und für den Fall von Anschlussfragen.
             </p>
             <p>
               Die Verarbeitung dieser Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO, sofern Ihre Anfrage mit der Erfüllung eines Vertrags zusammenhängt oder zur Durchführung vorvertraglicher Maßnahmen erforderlich ist. In allen übrigen Fällen beruht die Verarbeitung auf unserem berechtigten Interesse an der effektiven Bearbeitung der an uns gerichteten Anfragen (Art. 6 Abs. 1 lit. f DSGVO).
             </p>
             <p>
-              Zudem nutzen wir zur internen Weiterleitung von Kontaktformular-Anfragen den Messaging-Dienst Telegram (Telegram FZ-LLC / Telegram Messenger Inc.). Dabei werden Ihre im Formular eingegebenen Kontaktdaten an unsere interne Empfängergruppe übermittelt.
+              Zudem nutzen wir zur internen Weiterleitung von Kontaktformular-Anfragen den Messaging-Dienst Telegram (Telegram FZ-LLC / Telegram Messenger Inc.). Dabei werden Ihre im Formular eingegebenen Kontaktdaten an unsere interne Empfängergruppe übermittelt, auf die ausschließlich autorisierte Personen unseres Betriebs Zugriff haben.
             </p>
             <p>
               Bei einer Kontaktaufnahme über WhatsApp erfolgt die Kommunikation über WhatsApp Ireland Limited beziehungsweise verbundene Unternehmen von Meta. Dabei können personenbezogene Daten auch außerhalb der EU verarbeitet werden.
+            </p>
+            <p>
+              Ihre Daten werden gelöscht, sobald der Zweck der Speicherung entfällt (in der Regel nach abschließender Bearbeitung Ihrer Anfrage), sofern keine gesetzlichen Aufbewahrungspflichten (z. B. handels- oder steuerrechtliche Aufbewahrungsfristen von 6 bis 10 Jahren bei einem Vertragsschluss) entgegenstehen.
             </p>
           </PrivacyCard>
 
@@ -96,7 +99,10 @@ export default function DatenschutzPage() {
               Sie haben im Rahmen der gesetzlichen Vorschriften insbesondere das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16 DSGVO), Löschung (Art. 17 DSGVO), Einschränkung der Verarbeitung (Art. 18 DSGVO), Datenübertragbarkeit (Art. 20 DSGVO) sowie Widerspruch gegen die Verarbeitung Ihrer personenbezogenen Daten (Art. 21 DSGVO).
             </p>
             <p>
-              Zudem besteht ein Beschwerderecht bei einer zuständigen Datenschutzaufsichtsbehörde (Art. 77 DSGVO).
+              Eine erteilte Einwilligung zur Datenverarbeitung können Sie jederzeit mit Wirkung für die Zukunft formlos per E-Mail an {siteConfig.email} widerrufen.
+            </p>
+            <p>
+              Zudem besteht ein Beschwerderecht bei einer zuständigen Datenschutzaufsichtsbehörde (Art. 77 DSGVO). Zuständige Aufsichtsbehörde für Bayern ist das Bayerisches Landesamt für Datenschutzaufsicht (BayLDA), Promenade 18, 91522 Ansbach.
             </p>
           </PrivacyCard>
 
@@ -107,7 +113,7 @@ export default function DatenschutzPage() {
           </PrivacyCard>
 
           <PrivacyCard title="8. Stand dieser Datenschutzerklärung">
-            <p>Stand: November 2026</p>
+            <p>Stand: Dezember 2026</p>
           </PrivacyCard>
         </div>
       </div>

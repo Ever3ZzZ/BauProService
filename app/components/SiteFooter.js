@@ -11,6 +11,7 @@ export default function SiteFooter() {
             Trockenbau, Innenausbau, Spachtelarbeiten, Bodenverlegung und
             Renovierung in Bad Kissingen, Bad Brückenau, Fulda, Würzburg und
             Umgebung.
+            Hinweis: Meisterpflichtige Gewerke (wie z. B. Elektro-, Sanitär- oder Fliesenarbeiten) werden im Rahmen der Komplettabwicklung in Zusammenarbeit mit eingetragenen Fachbetrieben ausgeführt.
           </p>
         </div>
 
