@@ -188,9 +188,9 @@ const stepSlides = [
   {
     image: "/step3.png",
     label: "Schritt 2",
-    title: "Innenausbau & Lichtinstallation",
+    title: "Innenausbau & Deckenverkleidung",
     subtitle:
-      "Ausbau der Innenräume mit Beleuchtung und Deckenverkleidung",
+      "Ausbau der Innenräume mit Decken- und Wandausbau nach Maß",
   },
   {
     image: "/LastStep.jpg",
@@ -204,7 +204,7 @@ const stepSlides = [
 const badsanierungSlides = [
   {
     image: "/referenzen/badsanierung/badsanierung-01.jpg",
-    title: "Waschtisch & Lichtakzente",
+    title: "Waschtisch & Innenausbau",
   },
   {
     image: "/referenzen/badsanierung/badsanierung-02.jpg",
@@ -212,7 +212,7 @@ const badsanierungSlides = [
   },
   {
     image: "/referenzen/badsanierung/badsanierung-03.jpg",
-    title: "Duschbereich mit Dekorfliesen",
+    title: "Duschbereich & Ausbau",
   },
   {
     image: "/referenzen/badsanierung/badsanierung-04.jpg",
@@ -220,7 +220,7 @@ const badsanierungSlides = [
   },
   {
     image: "/referenzen/badsanierung/badsanierung-05.jpg",
-    title: "Fliesenbild & Poolbereich",
+    title: "Flächen & Raumgestaltung",
   },
   {
     image: "/referenzen/badsanierung/badsanierung-06.jpg",
@@ -228,7 +228,7 @@ const badsanierungSlides = [
   },
   {
     image: "/referenzen/badsanierung/badsanierung-07.jpg",
-    title: "Badezimmer mit Waschtisch",
+    title: "Badezimmer & Vorbereitung",
   },
   {
     image: "/referenzen/badsanierung/badsanierung-08.jpg",
@@ -236,7 +236,7 @@ const badsanierungSlides = [
   },
   {
     image: "/referenzen/badsanierung/badsanierung-09.jpg",
-    title: "Walk-in-Dusche",
+    title: "Walk-in-Bereich",
   },
 ];
 
@@ -386,9 +386,9 @@ function WorkCarousel() {
           Badsanierung & Innenausbau
         </h3>
         <p className="mt-3 max-w-4xl text-base leading-7 text-[#655e55] sm:text-lg sm:leading-8">
-          Hochwertige Fliesenarbeiten, moderne Badezimmer, bodengleiche Duschen
-          und individueller Innenausbau - sauber, präzise und langlebig
-          ausgeführt.
+          Komplettbetreuung beim Innenausbau und der Modernisierung von Räumen —
+          sauber, präzise und in Zusammenarbeit mit eingetragenen Fachbetrieben
+          für meisterpflichtige Gewerke umgesetzt.
         </p>
       </div>
 

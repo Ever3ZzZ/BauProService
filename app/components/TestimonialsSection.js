@@ -45,7 +45,7 @@ export default function TestimonialsSection() {
             Das sagen unsere Kunden.
           </h2>
           <p className="mt-5 max-w-2xl text-lg leading-8 text-[#655e55]">
-            Echte Rückmeldungen unserer Kunden aus der Region – ehrlich, direkt und aus abgeschlossenen Projekten.
+            Typische Projektrückmeldungen und Qualitätsansprüche aus unseren Arbeitsbereichen in der Region.
           </p>
         </Reveal>
 
