@@ -65,7 +65,7 @@ export default function ImpressumPage() {
             </LegalCard>
           )}
 
-          <LegalCard title="Aufsichtsbehörde / Zuständige Kammer">
+          <LegalCard title="Zuständige Kammer">
             <p>Handwerkskammer für Unterfranken</p>
             <p>Rennweger Ring 3, 97070 Würzburg</p>
             <p>
