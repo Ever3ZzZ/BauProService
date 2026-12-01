@@ -523,7 +523,7 @@ export default function Referenzen({ id }) {
               before="/before2.jpg"
               after="/after2.jpg"
               subtitle="Spachtelarbeiten & Malervorbereitung"
-              title="Waende sauber gespachtelt"
+              title="Wände sauber gespachtelt"
             />
           </Reveal>
         </div>
