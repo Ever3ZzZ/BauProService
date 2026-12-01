@@ -20,6 +20,7 @@ export const siteConfig = {
     "https://wa.me/4915224416907?text=Hallo%2C%20ich%20möchte%20gerne%20ein%20Angebot%20anfragen.",
 
   email: "info@bauproservice-rhoen.de",
+  vatId: "DE462400222", // <--- Добавили сюда
 
   address: {
     streetAddress: "Alexanderweg 27",

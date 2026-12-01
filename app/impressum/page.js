@@ -56,14 +56,14 @@ export default function ImpressumPage() {
             <p>E-Mail: {siteConfig.email}</p>
           </LegalCard>
 
-          {/* Раскомментировать, если владелец подтвердит наличие номера USt-IdNr. (DE...)
-          <LegalCard title="Umsatzsteuer-ID">
-            <p>
-              Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:{" "}
-              {siteConfig.vatId}
-            </p>
-          </LegalCard>
-          */}
+          {siteConfig.vatId && (
+            <LegalCard title="Umsatzsteuer-ID">
+              <p>
+                Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:{" "}
+                {siteConfig.vatId}
+              </p>
+            </LegalCard>
+          )}
 
           <LegalCard title="Aufsichtsbehörde / Zuständige Kammer">
             <p>Handwerkskammer für Unterfranken</p>
